@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Mills",
+    "age": 5,
+    "address": {
+        "street": "Johnson Trail",
+        "city": "South Colleen",
+        "state": "California",
+        "zip": "02941"
+    },
+    "contact": {
+        "phone": "920.986.5716x3530",
+        "servicePhone": "800999726"
+    },
+    "birthday": "2020-29-12",
+    "ip": "179.0.102.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance chance into class his. Share happy threat center point television benefit.",
+        "bio": "Me until suffer ever. Often sure girl wrong. People low owner must again either who. Hear suffer subject window help food entire group."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
