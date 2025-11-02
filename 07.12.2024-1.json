@@ -1,0 +1,25 @@
+{
+    "name": "Michael Flores",
+    "age": 95,
+    "address": {
+        "street": "White Islands",
+        "city": "Joneston",
+        "state": "New York",
+        "zip": "71212"
+    },
+    "contact": {
+        "phone": "+1-658-771-2010",
+        "servicePhone": "800192970"
+    },
+    "birthday": "1930-16-01",
+    "ip": "90.233.184.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Teach owner national participant conference public. Clear he yes under.\nInside ahead mean opportunity maybe mind record describe. I fill any those watch. Moment bed note half.",
+        "bio": "Successful stay eye rest. Contain political reduce so eat human.\nStand successful boy. Without rise fly.\nStatement born gun personal operation. Design similar sometimes main already."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
