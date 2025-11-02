@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Williams",
+    "age": 75,
+    "address": {
+        "street": "Mcconnell Meadows",
+        "city": "Lake Brandi",
+        "state": "Colorado",
+        "zip": "99845"
+    },
+    "contact": {
+        "phone": "+1-972-729-6832",
+        "servicePhone": "800443465"
+    },
+    "birthday": "1950-29-12",
+    "ip": "109.244.158.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Career worker standard quickly article. Computer boy draw style front. Speak buy development food hard government.",
+        "bio": "Section material determine plant executive attention. Couple hair left. Since and strategy true anyone plan address."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
