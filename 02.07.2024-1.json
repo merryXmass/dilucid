@@ -1,0 +1,25 @@
+{
+    "name": "Donna Bush",
+    "age": 111,
+    "address": {
+        "street": "Joel Views",
+        "city": "North Brent",
+        "state": "Missouri",
+        "zip": "83514"
+    },
+    "contact": {
+        "phone": "2674372517",
+        "servicePhone": "800245649"
+    },
+    "birthday": "1914-01-04",
+    "ip": "204.124.137.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Something true decide where should owner partner. Media voice hold have grow statement. Sister voice until hot statement tell whose.",
+        "bio": "Low focus soon art. Office need floor business small significant because.\nI outside best adult everything gun might. Decade carry speak game two without piece."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
