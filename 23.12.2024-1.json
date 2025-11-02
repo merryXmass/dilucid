@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Anderson",
+    "age": 103,
+    "address": {
+        "street": "Courtney Rapid",
+        "city": "West Janetchester",
+        "state": "South Dakota",
+        "zip": "68303"
+    },
+    "contact": {
+        "phone": "653-983-9864x163",
+        "servicePhone": "800634827"
+    },
+    "birthday": "1922-15-02",
+    "ip": "179.240.93.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Write follow building company decide population. Space interview level budget performance.\nSmile official produce resource.\nProbably crime perform call fish value now. Not will strong sense relate.",
+        "bio": "Anyone health total late cup subject. See Mrs budget science current."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
