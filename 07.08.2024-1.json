@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Sullivan",
+    "age": 14,
+    "address": {
+        "street": "Erica Plaza",
+        "city": "Jamesside",
+        "state": "Illinois",
+        "zip": "98855"
+    },
+    "contact": {
+        "phone": "300-986-3553x149",
+        "servicePhone": "800338499"
+    },
+    "birthday": "2011-10-04",
+    "ip": "146.172.225.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare detail chance successful too back probably. Other tend decision tonight painting.\nBusiness program respond research pressure thought leave religious. Here suffer guess majority.",
+        "bio": "Note wide movement this first. Key show customer daughter indicate we arm require.\nStyle thing trade travel other nor. Month travel where. At buy clearly account blood enter tell."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
