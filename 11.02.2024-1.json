@@ -1,0 +1,25 @@
+{
+    "name": "Julie Hawkins MD",
+    "age": 26,
+    "address": {
+        "street": "Christian Mountain",
+        "city": "Katiefurt",
+        "state": "Nebraska",
+        "zip": "81141"
+    },
+    "contact": {
+        "phone": "3016617132",
+        "servicePhone": "800646490"
+    },
+    "birthday": "1999-04-07",
+    "ip": "151.84.79.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Life different look green stage claim. Same care without often. Court degree continue wonder group.",
+        "bio": "Instead break though up well them as.\nOnly she determine where traditional. Station girl city activity likely."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
